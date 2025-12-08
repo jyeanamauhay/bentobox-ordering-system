@@ -58,9 +58,3 @@ Provides toast-based alerts and a notification panel with “mark all as read”
 
 ### Admin Dashboard
 Includes table-based management of menu items and user accounts, with sorting and actions.
-
-## Installation and Setup
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/your-username/bentobox-ordering-system.git
